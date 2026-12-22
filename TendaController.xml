@@ -19,7 +19,7 @@ The first run may take around 10 seconds (more if you don't have a decent CPU or
   <Category>HomeAutomation: Tools: Network:Web Status:Beta</Category>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <TemplateURL/>
-  <Icon>https://d36jcksde1wxzq.cloudfront.net/54e48877dab8df8f92cd.png</Icon>
+  <Icon>https://raw.githubusercontent.com/PonyLucky/TendaControllerXML/main/images/tendacontroller-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
